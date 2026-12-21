@@ -47,7 +47,7 @@ Features used:
 
 1. **Clone the repository**
  
-git clone https://github.com/Nithyanandhana/smart-crop-recommendation.git
+git clone https://github.com/ankithreddyo67-glitch/crop-recommendation.git
 
 cd smart-crop-recommendation
 
